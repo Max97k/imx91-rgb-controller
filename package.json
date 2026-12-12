@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@project-chip/matter-node.js": "^0.8.0",
-    "@project-chip/matter.js": "^0.8.0",
+    "@project-chip/matter.js": "^0.18.1",
     "winston": "^3.19.0"
   },
   "keywords": [
