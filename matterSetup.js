@@ -1,3 +1,6 @@
+// Copyright 2026 Max97k
+// SPDX-License-Identifier: MIT
+
 import { MatterServer } from '@project-chip/matter-node.js';
 import { StorageBackendMemory } from '@project-chip/matter-node.js/storage';
 import { StorageManager } from '@project-chip/matter.js/storage';

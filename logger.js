@@ -1,3 +1,6 @@
+// Copyright 2026 Max97k
+// SPDX-License-Identifier: MIT
+
 import winston from 'winston';
 
 const logger = winston.createLogger({

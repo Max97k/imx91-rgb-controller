@@ -1,3 +1,6 @@
+// Copyright 2026 Max97k
+// SPDX-License-Identifier: MIT
+
 import { rgbToRgbw } from './colorUtils.js';
 
 describe('RGB to RGBW conversion', () => {

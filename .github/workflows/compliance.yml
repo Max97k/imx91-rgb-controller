@@ -1,0 +1,30 @@
+name: Compliance, Test & SBOM
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  compliance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Verify SPDX headers & MIT metadata
+        run: |
+          python3 -c "import json, pathlib; assert json.loads(pathlib.Path('package.json').read_text()).get('license')=='MIT'; srcs=list(pathlib.Path('.').glob('*.js')); bad=[str(f) for f in srcs if 'SPDX-License-Identifier: MIT' not in f.read_text(encoding='utf-8')]; assert not bad, bad"
+      - name: Install, Lint, Test & Generate SBOM
+        run: |
+          npm ci --ignore-scripts
+          npm test
+          npm run lint
+          npx --yes @cyclonedx/cyclonedx-npm --spec-version 1.6 --output-file imx91-sbom.cdx.json
+      - name: Upload SBOM artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: imx91-sbom
+          path: imx91-sbom.cdx.json

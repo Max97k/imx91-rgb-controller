@@ -1,3 +1,6 @@
+// Copyright 2026 Max97k
+// SPDX-License-Identifier: MIT
+
 import http from 'http';
 import { readFile } from 'fs/promises';
 import path from 'path';
