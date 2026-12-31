@@ -2,7 +2,7 @@ English | [繁體中文](README_zh.md)
 
 # NXP i.MX 91S Matter RGB/RGBW LED Controller
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-NXP%20FRDM%20i.MX%2091S-red.svg)](https://www.nxp.com)
 [![Matter](https://img.shields.io/badge/Matter%20v1.2-Project%20CHIP-brightgreen.svg)](https://csa-iot.org)
 [![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A518.x%20ESM-green.svg)](https://nodejs.org)
@@ -253,4 +253,4 @@ npm run format
 - **NXP®**, **i.MX®**, and the NXP logo are registered trademarks of NXP B.V.
 - **Arm®** and **Cortex®** are registered trademarks of Arm Limited (or its subsidiaries) in the US and/or elsewhere.
 - **Matter™** and the Matter logo are trademarks of the Connectivity Standards Alliance (CSA).
-- All other product or service names are the property of their respective owners. This project is open-source and not officially affiliated with NXP B.V. or the Connectivity Standards Alliance.
+- All other product or service names are the property of their respective owners. This project is not officially affiliated with NXP B.V. or the Connectivity Standards Alliance.

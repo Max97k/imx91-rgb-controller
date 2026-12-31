@@ -14,9 +14,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Verify SPDX headers & MIT metadata
+      - name: Verify copyright headers & license metadata
         run: |
-          python3 -c "import json, pathlib; assert json.loads(pathlib.Path('package.json').read_text()).get('license')=='MIT'; srcs=list(pathlib.Path('.').glob('*.js')); bad=[str(f) for f in srcs if 'SPDX-License-Identifier: MIT' not in f.read_text(encoding='utf-8')]; assert not bad, bad"
+          python3 -c "import json, pathlib; assert json.loads(pathlib.Path('package.json').read_text()).get('license')=='UNLICENSED'; srcs=list(pathlib.Path('.').glob('*.js')); bad=[str(f) for f in srcs if 'All rights reserved.' not in f.read_text(encoding='utf-8')]; assert not bad, bad"
       - name: Install, Lint, Test & Generate SBOM
         run: |
           npm ci --ignore-scripts

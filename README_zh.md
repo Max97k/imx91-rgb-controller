@@ -2,7 +2,7 @@
 
 # NXP i.MX 91S Matter 智慧 RGB/RGBW LED 控制器
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![授權：All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-NXP%20FRDM%20i.MX%2091S-red.svg)](https://www.nxp.com)
 [![Matter](https://img.shields.io/badge/Matter%20v1.2-Project%20CHIP-brightgreen.svg)](https://csa-iot.org)
 [![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A518.x%20ESM-green.svg)](https://nodejs.org)
